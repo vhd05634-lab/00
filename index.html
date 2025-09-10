@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Fun Portal</title>
+  <style>
+    body { font-family: Arial; text-align: center; background: #f0f0f0; }
+    button { padding: 15px 25px; margin: 10px; font-size: 18px; cursor: pointer; }
+    iframe { width: 90%; height: 500px; border: none; margin-top: 20px; }
+  </style>
+</head>
+<body>
+  <h1>Welcome to Fun Portal</h1>
+  <button onclick="showSite('youtube')">YouTube</button>
+  <button onclick="showSite('instagram')">Instagram</button>
+  <button onclick="showSite('tiktok')">TikTok</button>
+  <button onclick="showSite('facebook')">Facebook</button>
+  <button onclick="showSite('games')">Games</button>
+
+  <div id="frameContainer"></div>
+
+  <script>
+    function showSite(site) {
+      let frameContainer = document.getElementById('frameContainer');
+      if (site === 'youtube') {
+        frameContainer.innerHTML = '<iframe src="https://www.youtube.com" allowfullscreen></iframe>';
+      } else if (site === 'instagram') {
+        frameContainer.innerHTML = '<iframe src="https://www.instagram.com" allowfullscreen></iframe>';
+      } else if (site === 'tiktok') {
+        frameContainer.innerHTML = '<iframe src="https://www.tiktok.com" allowfullscreen></iframe>';
+      } else if (site === 'facebook') {
+        frameContainer.innerHTML = '<iframe src="https://www.facebook.com" allowfullscreen></iframe>';
+      } else if (site === 'games') {
+        frameContainer.innerHTML = '<iframe src="https://www.crazygames.com/" allowfullscreen></iframe>';
+      }
+    }
+  </script>
+</body>
+</html>
